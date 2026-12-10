@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"O.sediqi93",
 			"شاه زمان پټان"
 		]
 	},
@@ -80,7 +81,7 @@
 	"footer-license-aria": "منښتليک مخ نه ليدنه وکړئ (نوې کړکۍ کې)",
 	"footer-source-code-aria": "د سرچينې کوډ مخ نه ليدنه وکړئ (نوې کړکۍ کې)",
 	"settings-menu-label-aria": "غوره‌نۍ پرانېستل",
-	"settings-menu-label": "اوڼنې",
+	"settings-menu-label": "تنځیمات",
 	"settings-theme-label": "پوښۍ",
 	"settings-theme-auto": "خپلکاره",
 	"settings-theme-auto-description": "د خپل ښوونگر پوښۍ وڅارئ",
